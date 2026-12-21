@@ -1,0 +1,9 @@
+<!-- evelyntec.com -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <polygon points="40,170 210,170 90,30" fill="#e8eaf6" stroke="#3949ab" stroke-width="3" />
+  <line x1="90" y1="30" x2="90" y2="170" stroke="#e53935" stroke-width="2" stroke-dasharray="5 4" />
+  <text x="48" y="100" font-family="Arial" font-size="20" font-style="italic" fill="#3949ab">a</text>
+  <text x="120" y="194" font-family="Arial" font-size="20" font-style="italic" fill="#3949ab">b</text>
+  <text x="158" y="95" font-family="Arial" font-size="20" font-style="italic" fill="#3949ab">c</text>
+  <text x="96" y="115" font-family="Arial" font-size="16" font-style="italic" fill="#e53935">h</text>
+</svg>

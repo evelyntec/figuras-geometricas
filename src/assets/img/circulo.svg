@@ -1,0 +1,10 @@
+<!-- evelyntec.com -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <circle cx="110" cy="110" r="90" fill="#fff4e6" stroke="#f57c00" stroke-width="4" />
+  <line x1="20" y1="110" x2="200" y2="110" stroke="#1e88e5" stroke-width="3" />
+  <line x1="110" y1="110" x2="174" y2="46" stroke="#43a047" stroke-width="3" />
+  <circle cx="110" cy="110" r="4" fill="#212121" />
+  <text x="132" y="70" font-family="Arial" font-size="20" font-weight="bold" fill="#43a047">r</text>
+  <text x="104" y="136" font-family="Arial" font-size="20" font-style="italic" fill="#1e88e5">d</text>
+  <text x="14" y="32" font-family="Arial" font-size="22" font-style="italic" fill="#212121">P</text>
+</svg>

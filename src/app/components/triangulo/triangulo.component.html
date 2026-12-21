@@ -1,0 +1,61 @@
+<!-- evelyntec.com -->
+<ion-card>
+  <ion-card-header>
+    <ion-card-title>Triángulo</ion-card-title>
+    <ion-card-subtitle>Perímetro</ion-card-subtitle>
+  </ion-card-header>
+
+  <ion-card-content>
+    <p>El perímetro de un triángulo es la suma de las medidas de sus tres lados, es decir, la longitud total de su contorno.</p>
+    <ion-img src="assets/img/triangulo.svg" alt="Triángulo escaleno con sus lados a, b y c"></ion-img>
+    <ion-text color="danger">
+      <p><strong>Fórmula:</strong> P = a + b + c</p>
+      <p><em>P</em>: perímetro · <em>a</em>, <em>b</em>, <em>c</em>: lados del triángulo</p>
+    </ion-text>
+  </ion-card-content>
+</ion-card>
+
+<form #formTriangulo="ngForm">
+  <ion-item>
+    <ion-input
+      type="number"
+      label="Lado A (cm)"
+      labelPlacement="stacked"
+      name="ladoA"
+      placeholder="Ej.: 10"
+      [(ngModel)]="ladoA"
+    ></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-input
+      type="number"
+      label="Lado B (cm)"
+      labelPlacement="stacked"
+      name="ladoB"
+      placeholder="Ej.: 20"
+      [(ngModel)]="ladoB"
+    ></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-input
+      type="number"
+      label="Lado C (cm)"
+      labelPlacement="stacked"
+      name="ladoC"
+      placeholder="Ej.: 15"
+      [(ngModel)]="ladoC"
+    ></ion-input>
+  </ion-item>
+
+  <ion-button (click)="calcularPerimetro()">Calcular el perímetro</ion-button>
+</form>
+
+<ion-text *ngIf="perimetro !== null">
+  <p class="resultado">El perímetro es {{ perimetro | number: '1.0-2' }} cm</p>
+</ion-text>
+
+<ion-text color="danger" *ngIf="mensajeError">
+  <p>{{ mensajeError }}</p>
+</ion-text>

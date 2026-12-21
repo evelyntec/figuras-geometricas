@@ -1,0 +1,39 @@
+<!-- evelyntec.com -->
+<ion-card>
+  <ion-card-header>
+    <ion-card-title>Círculo</ion-card-title>
+    <ion-card-subtitle>Perímetro</ion-card-subtitle>
+  </ion-card-header>
+
+  <ion-card-content>
+    <p>El perímetro de un círculo es la longitud de la línea curva que forma su borde.</p>
+    <ion-img src="assets/img/circulo.svg" alt="Círculo con su radio y su diámetro"></ion-img>
+    <ion-text color="danger">
+      <p><strong>Fórmula:</strong> P = 2 · π · r</p>
+      <p><em>P</em>: perímetro · <em>r</em>: radio · <em>d</em>: diámetro (d = 2r) · <em>π</em> ≈ 3,1416</p>
+    </ion-text>
+  </ion-card-content>
+</ion-card>
+
+<form #formCirculo="ngForm">
+  <ion-item>
+    <ion-input
+      type="number"
+      label="Radio (cm)"
+      labelPlacement="stacked"
+      name="radio"
+      placeholder="Ej.: 15"
+      [(ngModel)]="radio"
+    ></ion-input>
+  </ion-item>
+
+  <ion-button (click)="calcularPerimetro()">Calcular el perímetro</ion-button>
+</form>
+
+<ion-text *ngIf="perimetro !== null">
+  <p class="resultado">El perímetro es {{ perimetro | number: '1.2-2' }} cm</p>
+</ion-text>
+
+<ion-text color="danger" *ngIf="mensajeError">
+  <p>{{ mensajeError }}</p>
+</ion-text>
